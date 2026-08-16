@@ -1,0 +1,22 @@
+@model Books.Data.Models.Book
+@{
+    ViewBag.Title = "Delete book";
+}
+
+<h1>Delete book</h1>
+<p>Are you sure you want to delete this book?</p>
+<dl>
+    <dt>Title</dt>
+    <dd>@Model.Title</dd>
+    <dt>Author</dt>
+    <dd>@Model.Author</dd>
+</dl>
+
+@using (Html.BeginForm("Delete", "Books", new { id = Model.Id }, FormMethod.Post, null))
+{
+    @Html.AntiForgeryToken()
+    <p class="actions">
+        <button type="submit">Delete</button>
+        @Html.ActionLink("Cancel", "Details", new { id = Model.Id })
+    </p>
+}

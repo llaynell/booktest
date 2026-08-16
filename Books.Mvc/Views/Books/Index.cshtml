@@ -1,0 +1,33 @@
+@model IEnumerable<Books.Data.Models.Book>
+@{
+    ViewBag.Title = "Books";
+}
+
+<h1>Books</h1>
+<p>@Html.ActionLink("Create a book", "Create", null, new { @class = "button" })</p>
+
+<table>
+    <thead>
+        <tr>
+            <th>Title</th>
+            <th>Author</th>
+            <th>Publication year</th>
+            <th>Actions</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var book in Model)
+        {
+            <tr>
+                <td>@book.Title</td>
+                <td>@book.Author</td>
+                <td>@book.PublicationYear</td>
+                <td>
+                    @Html.ActionLink("View", "Details", new { id = book.Id }) |
+                    @Html.ActionLink("Edit", "Edit", new { id = book.Id }) |
+                    @Html.ActionLink("Delete", "Delete", new { id = book.Id })
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

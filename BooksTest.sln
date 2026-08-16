@@ -1,0 +1,33 @@
+﻿Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Books.Data", "Books.Data\Books.Data.csproj", "{A18EC702-DB42-4AA7-9FB6-8FDE40451111}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Books.Mvc", "Books.Mvc\Books.Mvc.csproj", "{B29FD813-EC53-4BB8-A0C7-90EF51562222}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Books.WebForms", "Books.WebForms\Books.WebForms.csproj", "{C3A0E924-FD64-4CC9-B1D8-A1F062673333}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A18EC702-DB42-4AA7-9FB6-8FDE40451111}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A18EC702-DB42-4AA7-9FB6-8FDE40451111}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A18EC702-DB42-4AA7-9FB6-8FDE40451111}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A18EC702-DB42-4AA7-9FB6-8FDE40451111}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B29FD813-EC53-4BB8-A0C7-90EF51562222}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B29FD813-EC53-4BB8-A0C7-90EF51562222}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B29FD813-EC53-4BB8-A0C7-90EF51562222}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B29FD813-EC53-4BB8-A0C7-90EF51562222}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C3A0E924-FD64-4CC9-B1D8-A1F062673333}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C3A0E924-FD64-4CC9-B1D8-A1F062673333}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C3A0E924-FD64-4CC9-B1D8-A1F062673333}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C3A0E924-FD64-4CC9-B1D8-A1F062673333}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,19 @@
+@model Books.Data.Models.Book
+@{
+    ViewBag.Title = "Create book";
+}
+
+<h1>Create book</h1>
+
+@using (Html.BeginForm())
+{
+    @Html.AntiForgeryToken()
+    @Html.ValidationSummary(true)
+
+    @Html.Partial("_BookForm", Model)
+
+    <p class="actions">
+        <button type="submit">Create</button>
+        @Html.ActionLink("Back to list", "Index")
+    </p>
+}
